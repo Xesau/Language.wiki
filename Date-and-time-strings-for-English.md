@@ -5,9 +5,6 @@
     datetime.syntax.without_names=%d %m %y at %h:%t:%s %A
     datetime.syntax.without_names_or_seconds=%d %m %y at %h:%t %A
 
-    login.error.login_incorrect=The entered username or email address could not be found.
-    login.error.password_incorrect=The entered password is incorrect.
-
     datetime.am=AM
     datetime.pm=PM
     datetime.month.1=January
